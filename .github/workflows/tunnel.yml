@@ -1,6 +1,8 @@
 name: us-egress
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 */5 * * *'
 permissions:
   contents: write
 jobs:
@@ -26,9 +28,8 @@ jobs:
             sleep 3
           done
           D=${H#https://}
-          echo "vless://$UUID@$D:443?encryption=none&security=tls&sni=$D&type=ws&host=$D&path=%2Fws#US-GH" > tunnel.txt
-          echo "GEO=$(curl -s -m 10 https://ipinfo.io/country)" >> tunnel.txt
+          { echo "vless://$UUID@$D:443?encryption=none&security=tls&sni=$D&type=ws&host=$D&path=%2Fws#US-GH"; echo "GEO=$(curl -s -m 10 https://ipinfo.io/country)"; echo "START=$(date -u +%FT%TZ)"; } > tunnel.txt
           git config user.email bot@local
           git config user.name bot
-          git add tunnel.txt && git commit -m link && git push
+          git add tunnel.txt && git commit -m "tunnel $(date -u +%s)" && git push
           sleep 20000
