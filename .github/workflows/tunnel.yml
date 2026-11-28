@@ -1,0 +1,34 @@
+name: us-egress
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tunnel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: build-and-run
+        run: |
+          set -e
+          curl -sL -o x.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -oq x.zip && chmod +x xray
+          curl -sL -o cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+          chmod +x cloudflared
+          UUID=$(cat /proc/sys/kernel/random/uuid)
+          printf '%s' "{\"log\":{\"loglevel\":\"warning\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":8080,\"protocol\":\"vless\",\"settings\":{\"clients\":[{\"id\":\"$UUID\"}],\"decryption\":\"none\"},\"streamSettings\":{\"network\":\"ws\",\"wsSettings\":{\"path\":\"/ws\"}}}],\"outbounds\":[{\"protocol\":\"freedom\"}]}" > c.json
+          ./xray -c c.json > /dev/null 2>&1 &
+          ./cloudflared tunnel --url http://127.0.0.1:8080 --no-autoupdate > cf.log 2>&1 &
+          for i in $(seq 1 40); do
+            H=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' cf.log | head -1 || true)
+            [ -n "$H" ] && break
+            sleep 3
+          done
+          D=${H#https://}
+          echo "vless://$UUID@$D:443?encryption=none&security=tls&sni=$D&type=ws&host=$D&path=%2Fws#US-GH" > tunnel.txt
+          echo "GEO=$(curl -s -m 10 https://ipinfo.io/country)" >> tunnel.txt
+          git config user.email bot@local
+          git config user.name bot
+          git add tunnel.txt && git commit -m link && git push
+          sleep 20000
