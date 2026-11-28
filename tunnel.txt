@@ -1,0 +1,2 @@
+vless://18f65e36-c48b-4427-860d-c6cc81551d59@truly-volvo-retrieval-singh.trycloudflare.com:443?encryption=none&security=tls&sni=truly-volvo-retrieval-singh.trycloudflare.com&type=ws&host=truly-volvo-retrieval-singh.trycloudflare.com&path=%2Fws#US-GH
+GEO=US
