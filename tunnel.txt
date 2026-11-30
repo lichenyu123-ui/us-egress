@@ -1,3 +1,3 @@
-vless://9df1f3b2-753b-48ed-8ab2-157efb399786@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2Fws#US-GH
+vless://12ce66b1-b09c-4938-9ef8-21fc539adba2@lang-beer-affecting-attended.trycloudflare.com:443?encryption=none&security=tls&sni=lang-beer-affecting-attended.trycloudflare.com&type=ws&host=lang-beer-affecting-attended.trycloudflare.com&path=%2Fws#US-GH
 GEO=US
-START=2026-11-30T06:00:14Z
+START=2026-11-30T10:59:21Z
