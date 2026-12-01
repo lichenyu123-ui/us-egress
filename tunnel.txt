@@ -1,3 +1,3 @@
-vless://02e3d763-16c2-4e67-b4e6-45ed742dad68@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2Fws#US-GH
+vless://e8625c86-a6c4-4c6c-a69c-4c9c62d087de@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2Fws#US-GH
 GEO=US
-START=2026-12-01T16:43:23Z
+START=2026-12-01T21:48:23Z
