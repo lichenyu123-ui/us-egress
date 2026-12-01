@@ -1,3 +1,3 @@
-vless://68843f01-e907-4af7-b84a-c81532de4aec@reaches-practitioner-bands-proprietary.trycloudflare.com:443?encryption=none&security=tls&sni=reaches-practitioner-bands-proprietary.trycloudflare.com&type=ws&host=reaches-practitioner-bands-proprietary.trycloudflare.com&path=%2Fws#US-GH
-GEO=US
-START=2026-12-01T07:03:39Z
+vless://8f000c01-7812-43d4-9af7-b7e4d32abf15@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2Fws#US-GH
+GEO=CA
+START=2026-12-01T11:59:43Z
