@@ -1,3 +1,3 @@
-vless://949a0d73-12b8-4d17-a2b6-878b1f707de7@jpg-saying-state-wolf.trycloudflare.com:443?encryption=none&security=tls&sni=jpg-saying-state-wolf.trycloudflare.com&type=ws&host=jpg-saying-state-wolf.trycloudflare.com&path=%2Fws#US-GH
+vless://8a95c85c-0427-47ac-9ab9-0e303ec76f77@:443?encryption=none&security=tls&sni=&type=ws&host=&path=%2Fws#US-GH
 GEO=US
-START=2026-12-03T12:06:02Z
+START=2026-12-03T16:53:41Z
