@@ -1,3 +1,3 @@
-vless://f0d34fca-2216-4bea-af53-9f1f4053c0ce@integrity-edited-sir-brought.trycloudflare.com:443?encryption=none&security=tls&sni=integrity-edited-sir-brought.trycloudflare.com&type=ws&host=integrity-edited-sir-brought.trycloudflare.com&path=%2Fws#US-GH
+vless://0fa00904-b8e2-449d-82fb-5c72db877012@proportion-signed-technological-floating.trycloudflare.com:443?encryption=none&security=tls&sni=proportion-signed-technological-floating.trycloudflare.com&type=ws&host=proportion-signed-technological-floating.trycloudflare.com&path=%2Fws#US-GH
 GEO=US
-START=2026-12-07T10:58:35Z
+START=2026-12-07T15:54:08Z
