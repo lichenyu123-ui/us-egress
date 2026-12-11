@@ -1,3 +1,3 @@
-vless://7a376a80-d492-4136-ac86-085fef0e523c@finds-listen-tasks-like.trycloudflare.com:443?encryption=none&security=tls&sni=finds-listen-tasks-like.trycloudflare.com&type=ws&host=finds-listen-tasks-like.trycloudflare.com&path=%2Fws#US-GH
+vless://5185e099-6d88-4191-914b-837d5c7e9ae3@maple-labeled-genius-hudson.trycloudflare.com:443?encryption=none&security=tls&sni=maple-labeled-genius-hudson.trycloudflare.com&type=ws&host=maple-labeled-genius-hudson.trycloudflare.com&path=%2Fws#US-GH
 GEO=US
-START=2026-12-11T00:58:45Z
+START=2026-12-11T06:26:24Z
